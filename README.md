@@ -61,6 +61,8 @@ model on first use).
 `Transcrever.exe` (installed alongside, in `%LocalAppData%\Ditar`) transcribes files and folders:
 
 ```powershell
+Ditar --version                         # print the installed version and exit
+Transcrever --version                   # print the installed version and exit
 Transcrever .\meeting.m4a                # one file
 Transcrever "C:\audio\inbox"             # a whole folder
 Transcrever -r .\folder-with-subfolders  # include subfolders

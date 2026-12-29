@@ -472,6 +472,7 @@ def _setup_frozen_logging() -> None:
 
 def parse_args() -> argparse.Namespace:
     p = argparse.ArgumentParser(description="Ditado por voz local (toggle) com faster-whisper.")
+    p.add_argument("--version", action="version", version=f"Ditar {version.VERSION}")
     p.add_argument(
         "--hotkey",
         default="ctrl+alt+d",

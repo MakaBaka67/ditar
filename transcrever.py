@@ -70,6 +70,7 @@ _add_cuda_dlls_to_path()
 from faster_whisper import WhisperModel  # noqa: E402
 
 import firstrun  # noqa: E402
+import version  # noqa: E402
 
 
 def hard_exit(code: int = 0) -> None:
@@ -261,6 +262,7 @@ def transcribe_one(
 
 def parse_args() -> argparse.Namespace:
     p = argparse.ArgumentParser(description="Transcreve audio com faster-whisper local.")
+    p.add_argument("--version", action="version", version=f"Transcrever {version.VERSION}")
     p.add_argument(
         "paths",
         type=Path,

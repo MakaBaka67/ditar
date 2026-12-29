@@ -49,6 +49,8 @@ em segundos; **trocar o modelo exige reiniciar o Ditar** (e baixa o novo modelo 
 `Transcrever.exe` (instalado junto, em `%LocalAppData%\Ditar`) transcreve arquivos e pastas:
 
 ```powershell
+Ditar --version                         # mostrar a versão instalada e sair
+Transcrever --version                   # mostrar a versão instalada e sair
 Transcrever .\reuniao.m4a               # um arquivo
 Transcrever "C:\audios\caixa-de-entrada" # uma pasta inteira
 Transcrever -r .\pasta-com-subpastas     # incluir subpastas
